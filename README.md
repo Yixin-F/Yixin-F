@@ -20,4 +20,4 @@
 </p>
 
 
-![Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=Yixin-F&show_icons=true)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Yixin-F&theme=default)
