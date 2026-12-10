@@ -19,5 +19,4 @@
   <img src="https://img.shields.io/badge/CUDA-76B900?logo=nvidia&logoColor=white"/></a>&nbsp 
 </p>
 
-
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Yixin-F&theme=default)
+![Stats](https://github-stats-extended.vercel.app/api?username=Yixin-F&show_icons=true)
